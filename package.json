@@ -1,0 +1,29 @@
+{
+  "name": "my-web-project",
+  "version": "1.0.0",
+  "description": "A responsive web project with CSS-only circular donut shapes and smooth hover effects, utilizing Shopify Liquid for dynamic content.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'"
+  },
+  "keywords": [
+    "responsive",
+    "css",
+    "shopify",
+    "liquid",
+    "donut",
+    "hover"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {},
+  "homepage": "https://yourprojecthomepage.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/my-web-project.git"
+  }
+}
